@@ -202,9 +202,23 @@ const year = 2027;
 		<meta name="description" content={description} />
 		<meta name="robots" content="max-image-preview:large" />
 		<meta name="generator" content={Astro.generator} />
-		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="/favicon-32x32.png"
+		/>
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="16x16"
+			href="/favicon-16x16.png"
+		/>
+		<link
+			rel="apple-touch-icon"
+			sizes="180x180"
+			href="/apple-touch-icon.png"
+		/>
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 
@@ -299,7 +313,9 @@ const year = 2027;
 		<!-- Background Ambience (Skewed Rays & Grain) -->
 		<div class="ds-bg-viewport" aria-hidden="true">
 			<div class="ds-bg-rays">
-				{Array.from({ length: 5 }).map(() => <div class="ds-bg-ray" />)}
+				{Array.from({ length: 5 }).map(() => (
+					<div class="ds-bg-ray" />
+				))}
 			</div>
 			<div class="ds-bg-noise"></div>
 		</div>
@@ -309,9 +325,8 @@ const year = 2027;
 			<aside class="ds-topbar" aria-label="Aviso de promoção">
 				<span class="ds-topbar-tag">Condição {year}</span>
 				<span>
-					Acesso completo ao <strong
-						>Método Tático School + 2 Bônus</strong
-					>
+					Acesso completo ao{" "}
+					<strong>Método Tático School + 2 Bônus</strong>
 				</span>
 			</aside>
 
@@ -323,26 +338,31 @@ const year = 2027;
 					<div class="ds-container">
 						<div class="ds-hero-header">
 							<div class="ds-eyebrow">
-								<span class="ds-eyebrow-line" aria-hidden="true"
+								<span
+									class="ds-eyebrow-line"
+									aria-hidden="true"
 								></span>
 								<em>Produtividade &amp; Organização Tática</em>
 								<span
 									class="ds-eyebrow-line reverse"
-									aria-hidden="true"></span>
+									aria-hidden="true"
+								></span>
 							</div>
 
 							<h1 class="ds-heading-display">
-								Identificar seus objetivos é o caminho <span
-									class="tone-secondary"
-									>mais rápido para o sucesso.</span
-								>
+								Identificarr seus objetivos é o caminho{" "}
+								<span class="tone-secondary">
+									mais rápido para o sucesso.
+								</span>
 							</h1>
 
 							<p class="ds-lead">
 								Pare de perder dias inteiros com tarefas
-								dispersas. Conheça a <strong
-									>Planilha Inteligente do Método Tático</strong
-								>: um sistema prático no Google Sheets que
+								dispersas. Conheça a{" "}
+								<strong>
+									Planilha Inteligente do Método Tático
+								</strong>
+								: um sistema prático no Google Sheets que
 								transforma o caos da rotina em foco, clareza e
 								execução diária — acessível no celular e no
 								computador.
@@ -363,9 +383,7 @@ const year = 2027;
 									</div>
 									<span>AULA EXPLICATIVA DO MÉTODO</span>
 									<span class="ds-video-quality">
-										<span
-											class="ds-pulse-dot ds-pulse-dot-sm"
-										></span>
+										<span class="ds-pulse-dot ds-pulse-dot-sm"></span>
 										HD 1080p
 									</span>
 								</div>
@@ -398,9 +416,7 @@ const year = 2027;
 												viewBox="0 0 24 24"
 												fill="currentColor"
 											>
-												<path
-													d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"
-												></path>
+												<path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"></path>
 											</svg>
 											<svg
 												class="ds-icon-pause"
@@ -412,13 +428,15 @@ const year = 2027;
 													y="5"
 													width="4"
 													height="14"
-													rx="1"></rect>
+													rx="1"
+												></rect>
 												<rect
 													x="14"
 													y="5"
 													width="4"
 													height="14"
-													rx="1"></rect>
+													rx="1"
+												></rect>
 											</svg>
 										</span>
 									</button>
@@ -444,26 +462,25 @@ const year = 2027;
 											height="14"
 											viewBox="0 0 256 256"
 											fill="currentColor"
-											><path d={arrowPath}></path></svg
 										>
+											<path d={arrowPath}></path>
+										</svg>
 									</span>
 								</a>
 							</div>
 
 							<div class="ds-trust-pills">
-								{
-									trustItems.map((item) => (
-										<span class="ds-trust-item">
-											<svg
-												viewBox="0 0 256 256"
-												fill="currentColor"
-											>
-												<path d={checkPath} />
-											</svg>
-											{item}
-										</span>
-									))
-								}
+								{trustItems.map((item) => (
+									<span class="ds-trust-item">
+										<svg
+											viewBox="0 0 256 256"
+											fill="currentColor"
+										>
+											<path d={checkPath} />
+										</svg>
+										{item}
+									</span>
+								))}
 							</div>
 						</div>
 					</div>
@@ -476,12 +493,15 @@ const year = 2027;
 					<div class="ds-container">
 						<div class="ds-section-header">
 							<div class="ds-eyebrow">
-								<span class="ds-eyebrow-line" aria-hidden="true"
+								<span
+									class="ds-eyebrow-line"
+									aria-hidden="true"
 								></span>
 								<em>Chega de Sobrecarga e Frustração</em>
 								<span
 									class="ds-eyebrow-line reverse"
-									aria-hidden="true"></span>
+									aria-hidden="true"
+								></span>
 							</div>
 							<h2 class="ds-heading-section">
 								Você não vai mais desperdiçar seu tempo:
@@ -494,26 +514,22 @@ const year = 2027;
 						</div>
 
 						<div class="ds-grid-3">
-							{
-								problems.map((p) => (
-									<article
-										class:list={[
-											"ds-card-raised",
-											"ds-problem-card",
-											p.tilt,
-										]}
-									>
-										<div>
-											<div class="ds-badge-num">
-												{p.num}
-											</div>
-											<h3>{p.title}</h3>
-											<p>{p.text}</p>
-										</div>
-										<span class="ds-card-tag">{p.tag}</span>
-									</article>
-								))
-							}
+							{problems.map((p) => (
+								<article
+									class:list={[
+										"ds-card-raised",
+										"ds-problem-card",
+										p.tilt,
+									]}
+								>
+									<div>
+										<div class="ds-badge-num">{p.num}</div>
+										<h3>{p.title}</h3>
+										<p>{p.text}</p>
+									</div>
+									<span class="ds-card-tag">{p.tag}</span>
+								</article>
+							))}
 						</div>
 					</div>
 				</section>
@@ -525,12 +541,15 @@ const year = 2027;
 					<div class="ds-container">
 						<div class="ds-section-header">
 							<div class="ds-eyebrow">
-								<span class="ds-eyebrow-line" aria-hidden="true"
+								<span
+									class="ds-eyebrow-line"
+									aria-hidden="true"
 								></span>
 								<em>O Ecossistema Completo</em>
 								<span
 									class="ds-eyebrow-line reverse"
-									aria-hidden="true"></span>
+									aria-hidden="true"
+								></span>
 							</div>
 							<h2 class="ds-heading-section">
 								O que você vai dominar e receber com esse método
@@ -544,68 +563,64 @@ const year = 2027;
 						</div>
 
 						<div class="ds-grid-2">
-							{
-								features.map((f) => (
-									<article
-										class="ds-card-raised ds-feature-card"
-										id={f.id}
-									>
-										<div>
-											<div class="ds-feature-badge-wrap">
-												{f.badge && (
-													<span
-														class:list={[
-															"ds-feature-badge",
-															{ bonus: f.bonus },
-														]}
-													>
-														{f.badge}
-													</span>
-												)}
+							{features.map((f) => (
+								<article
+									class="ds-card-raised ds-feature-card"
+									id={f.id}
+								>
+									<div>
+										<div class="ds-feature-badge-wrap">
+											{f.badge && (
 												<span
 													class:list={[
-														"ds-feature-meta",
-														{ "is-bonus": f.bonus },
+														"ds-feature-badge",
+														{ bonus: f.bonus },
 													]}
 												>
-													{f.meta}
+													{f.badge}
 												</span>
-											</div>
-											<div class="ds-feature-media has-cover">
-												<Image
-													src={f.image}
-													alt={f.alt}
-													class="is-cover"
-													widths={[400, 800]}
-													sizes="(max-width: 809px) 100vw, 560px"
-													loading="lazy"
-												/>
-											</div>
-											<div class="ds-feature-content">
-												<h3>{f.title}</h3>
-												<p>{f.text}</p>
-												<ul class="ds-feature-bullets">
-													{f.bullets.map((b) => (
-														<li class="ds-feature-bullet">
-															<svg
-																viewBox="0 0 256 256"
-																fill="currentColor"
-															>
-																<path
-																	d={
-																		checkPath
-																	}
-																/>
-															</svg>
-															{b}
-														</li>
-													))}
-												</ul>
-											</div>
+											)}
+											<span
+												class:list={[
+													"ds-feature-meta",
+													{ "is-bonus": f.bonus },
+												]}
+											>
+												{f.meta}
+											</span>
 										</div>
-									</article>
-								))
-							}
+										<div class="ds-feature-media has-cover">
+											<Image
+												src={f.image}
+												alt={f.alt}
+												class="is-cover"
+												widths={[400, 800]}
+												sizes="(max-width: 809px) 100vw, 560px"
+												loading="lazy"
+											/>
+										</div>
+										<div class="ds-feature-content">
+											<h3>{f.title}</h3>
+											<p>{f.text}</p>
+											<ul class="ds-feature-bullets">
+												{f.bullets.map((b) => (
+													<li class="ds-feature-bullet">
+														<svg
+															viewBox="0 0 256 256"
+															fill="currentColor"
+														>
+															<path
+																d={checkPath}
+															/>
+														</svg>
+														{b}
+													</li>
+												))}
+											</ul>
+										</div>
+									</div>
+								</article>
+							))}
 						</div>
 					</div>
 				</section>
@@ -620,10 +635,12 @@ const year = 2027;
 								<div class="ds-eyebrow ds-eyebrow-dark">
 									<span
 										class="ds-eyebrow-line"
-										aria-hidden="true"></span>
+										aria-hidden="true"
+									></span>
 									<span
 										class="ds-eyebrow-line reverse"
-										aria-hidden="true"></span>
+										aria-hidden="true"
+									></span>
 								</div>
 								<h2>
 									A diferença entre o sucesso e o fracasso
@@ -636,9 +653,7 @@ const year = 2027;
 									rotina, suas metas e seu futuro?
 								</p>
 
-								<div
-									class="ds-btn-pill-wrap ds-btn-pill-wrap-inverse"
-								>
+								<div class="ds-btn-pill-wrap ds-btn-pill-wrap-inverse">
 									<a
 										href="#oferta"
 										class="ds-btn-pill ds-btn-pill-inverse"
@@ -654,9 +669,9 @@ const year = 2027;
 												height="14"
 												viewBox="0 0 256 256"
 												fill="currentColor"
-												><path d={arrowPath}
-												></path></svg
 											>
+												<path d={arrowPath}></path>
+											</svg>
 										</span>
 									</a>
 								</div>
@@ -672,34 +687,35 @@ const year = 2027;
 					<div class="ds-container">
 						<div class="ds-section-header">
 							<div class="ds-eyebrow">
-								<span class="ds-eyebrow-line" aria-hidden="true"
+								<span
+									class="ds-eyebrow-line"
+									aria-hidden="true"
 								></span>
 								<em>Vagas Promocionais Abertas</em>
 								<span
 									class="ds-eyebrow-line reverse"
-									aria-hidden="true"></span>
+									aria-hidden="true"
+								></span>
 							</div>
 							<h2 class="ds-heading-section">
 								Para você ter acesso a esse método, basta
 								garantir sua vaga agora mesmo!
 							</h2>
 							<p class="ds-lead">
-								Acesso instantâneo a todo o material atualizado {
-									year
-								}.
+								Acesso instantâneo a todo o material atualizado{" "}
+								{year}.
 							</p>
 						</div>
 
 						<div class="ds-offer-box">
 							<div class="ds-offer-top-ribbon">
-								<span
-									>⚡ ACESSO COMPLETO ATUALIZADO PARA VERSÃO {
-										year
-									}.</span
-								>
-								<span class="ds-ribbon-tag"
-									>OFERTA POR TEMPO LIMITADO</span
-								>
+								<span>
+									⚡ ACESSO COMPLETO ATUALIZADO PARA VERSÃO{" "}
+									{year}.
+								</span>
+								<span class="ds-ribbon-tag">
+									OFERTA POR TEMPO LIMITADO
+								</span>
 							</div>
 
 							<div class="ds-offer-body">
@@ -712,27 +728,23 @@ const year = 2027;
 								</div>
 
 								<ul class="ds-offer-checklist">
-									{
-										checklist.map((item) => (
-											<li class="ds-check-item">
-												<span class="ds-check-icon">
-													<svg
-														viewBox="0 0 24 24"
-														fill="none"
-														stroke="currentColor"
-													>
-														<polyline points="20 6 9 17 4 12" />
-													</svg>
-												</span>
-												<span>
-													<strong>
-														{item.strong}
-													</strong>
-													{item.rest}
-												</span>
-											</li>
-										))
-									}
+									{checklist.map((item) => (
+										<li class="ds-check-item">
+											<span class="ds-check-icon">
+												<svg
+													viewBox="0 0 24 24"
+													fill="none"
+													stroke="currentColor"
+												>
+													<polyline points="20 6 9 17 4 12" />
+												</svg>
+											</span>
+											<span>
+												<strong>{item.strong}</strong>
+												{item.rest}
+											</span>
+										</li>
+									))}
 								</ul>
 
 								<div class="ds-pricing-display">
@@ -745,18 +757,16 @@ const year = 2027;
 								</div>
 
 								<div class="ds-offer-cta-wrap">
-									<div
-										class="ds-btn-pill-wrap ds-btn-pill-wrap-offer"
-									>
+									<div class="ds-btn-pill-wrap ds-btn-pill-wrap-offer">
 										<button
 											type="button"
 											class="ds-btn-pill ds-btn-pill-offer"
 											id="btn-checkout"
 											data-checkout-url={CHECKOUT_URL}
 										>
-											<span
-												>QUERO DAR O PRIMEIRO PASSO</span
-											>
+											<span>
+												QUERO DAR O PRIMEIRO PASSO
+											</span>
 											<span
 												class="ds-btn-arrow"
 												aria-hidden="true"
@@ -766,9 +776,9 @@ const year = 2027;
 													height="16"
 													viewBox="0 0 256 256"
 													fill="currentColor"
-													><path d={arrowPath}
-													></path></svg
 												>
+													<path d={arrowPath}></path>
+												</svg>
 											</span>
 										</button>
 									</div>
@@ -777,13 +787,14 @@ const year = 2027;
 										<svg
 											viewBox="0 0 256 256"
 											fill="currentColor"
-											><path d={checkPath}></path></svg
 										>
-										<span
-											>Compra 100% Criptografada •
-											Garantia Incondicional de 7 Dias •
-											Acesso Imediato</span
-										>
+											<path d={checkPath}></path>
+										</svg>
+										<span>
+											Compra 100% Criptografada • Garantia
+											Incondicional de 7 Dias • Acesso
+											Imediato
+										</span>
 									</div>
 								</div>
 							</div>
@@ -815,14 +826,14 @@ const year = 2027;
 										100% SEGURO — GARANTIA TOTAL DE 7 DIAS
 									</h3>
 									<p>
-										Você ainda vai receber <strong
-											>7 dias grátis</strong
-										> para aprender e aplicar. Caso mesmo depois
-										disso você ainda não se convença de que esse
-										método é capaz de mudar a sua vida e seus
-										resultados, dentro desse período de 7 dias
-										você pode solicitar seu dinheiro de volta
-										que eu devolvo 100%.
+										Você ainda vai receber{" "}
+										<strong>7 dias grátis</strong> para
+										aprender e aplicar. Caso mesmo depois
+										disso você ainda não se convença de que
+										esse método é capaz de mudar a sua vida
+										e seus resultados, dentro desse período
+										de 7 dias você pode solicitar seu
+										dinheiro de volta que eu devolvo 100%.
 									</p>
 									<p>
 										Sem perguntas, sem letras miúdas. Então
@@ -836,9 +847,9 @@ const year = 2027;
 											class="ds-btn-secondary"
 											id="guarantee-cta"
 										>
-											<span
-												>Quero Testar Sem Nenhum Risco</span
-											>
+											<span>
+												Quero Testar Sem Nenhum Risco
+											</span>
 											<span aria-hidden="true">→</span>
 										</a>
 									</div>
@@ -855,12 +866,15 @@ const year = 2027;
 					<div class="ds-container">
 						<div class="ds-section-header">
 							<div class="ds-eyebrow">
-								<span class="ds-eyebrow-line" aria-hidden="true"
+								<span
+									class="ds-eyebrow-line"
+									aria-hidden="true"
 								></span>
 								<em>Perguntas Frequentes</em>
 								<span
 									class="ds-eyebrow-line reverse"
-									aria-hidden="true"></span>
+									aria-hidden="true"
+								></span>
 							</div>
 							<h2 class="ds-heading-section">
 								Dúvidas Frequentes
@@ -873,35 +887,33 @@ const year = 2027;
 						</div>
 
 						<div class="ds-faq-stack">
-							{
-								faqs.map((faq, i) => (
-									<div class="ds-faq-item">
-										<button
-											type="button"
-											class="ds-faq-trigger"
-											id={`faq-trigger-${i + 1}`}
-											aria-expanded="false"
-											aria-controls={`faq-content-${i + 1}`}
+							{faqs.map((faq, i) => (
+								<div class="ds-faq-item">
+									<button
+										type="button"
+										class="ds-faq-trigger"
+										id={`faq-trigger-${i + 1}`}
+										aria-expanded="false"
+										aria-controls={`faq-content-${i + 1}`}
+									>
+										<span>{faq.q}</span>
+										<span
+											class="ds-faq-icon"
+											aria-hidden="true"
 										>
-											<span>{faq.q}</span>
-											<span
-												class="ds-faq-icon"
-												aria-hidden="true"
-											>
-												+
-											</span>
-										</button>
-										<div
-											class="ds-faq-content"
-											id={`faq-content-${i + 1}`}
-											role="region"
-											aria-labelledby={`faq-trigger-${i + 1}`}
-										>
-											<p>{faq.a}</p>
-										</div>
+											+
+										</span>
+									</button>
+									<div
+										class="ds-faq-content"
+										id={`faq-content-${i + 1}`}
+										role="region"
+										aria-labelledby={`faq-trigger-${i + 1}`}
+									>
+										<p>{faq.a}</p>
 									</div>
-								))
-							}
+								</div>
+							))}
 						</div>
 					</div>
 				</section>
@@ -916,26 +928,21 @@ const year = 2027;
 					<div class="ds-footer-grid">
 						<div class="ds-footer-brand">
 							<div class="ds-brand-logo ds-brand-logo-inverse">
-								<svg viewBox="0 0 256 256"
-									><path d={folderPath}></path></svg
-								>
+								<svg viewBox="0 0 256 256">
+									<path d={folderPath}></path>
+								</svg>
 							</div>
 							<span>Tático School</span>
 						</div>
 
 						<ul class="ds-footer-links">
-							{
-								footerLinks.map((link) => (
-									<li>
-										<a
-											href={link.href}
-											class="ds-footer-link"
-										>
-											{link.label}
-										</a>
-									</li>
-								))
-							}
+							{footerLinks.map((link) => (
+								<li>
+									<a href={link.href} class="ds-footer-link">
+										{link.label}
+									</a>
+								</li>
+							))}
 							<li>
 								<button
 									type="button"
@@ -959,11 +966,13 @@ const year = 2027;
 						</ul>
 
 						<p class="ds-footer-copy">
-							© {year} Tático School. Todos os direitos reservados.<br
-							/>
-							Este site e seu conteúdo não são afiliados ao Google,
-							Meta ou Facebook. Os resultados podem variar de acordo
-							com o comprometimento e aplicação individual de cada aluno.
+							© {year} Tático School. Todos os direitos
+							reservados.
+							<br />
+							Este site e seu conteúdo não são afiliados ao
+							Google, Meta ou Facebook. Os resultados podem variar
+							de acordo com o comprometimento e aplicação
+							individual de cada aluno.
 						</p>
 					</div>
 				</div>
@@ -983,8 +992,10 @@ const year = 2027;
 					type="button"
 					class="ds-modal-close"
 					data-close-modal="modal-termos"
-					aria-label="Fechar">✕</button
+					aria-label="Fechar"
 				>
+					✕
+				</button>
 				<h3 id="modal-termos-title">Termos de Uso</h3>
 				<p>
 					Bem-vindo ao <strong>Tático School</strong>. Ao adquirir ou
@@ -992,26 +1003,27 @@ const year = 2027;
 					e condições:
 				</p>
 				<p>
-					1. <strong>Uso Pessoal:</strong> O material, planilhas e vídeos
-					são licenciados para uso estritamente individual. É proibida a
-					redistribuição, revenda, compartilhamento público de links de
-					acesso ou reprodução total ou parcial sem autorização prévia por
-					escrito.
+					1. <strong>Uso Pessoal:</strong> O material, planilhas e
+					vídeos são licenciados para uso estritamente individual. É
+					proibida a redistribuição, revenda, compartilhamento público
+					de links de acesso ou reprodução total ou parcial sem
+					autorização prévia por escrito.
 				</p>
 				<p>
-					2. <strong>Acesso e Atualizações:</strong> O comprador tem acesso
-					à sua cópia da planilha atualizada {year}.
+					2. <strong>Acesso e Atualizações:</strong> O comprador tem
+					acesso à sua cópia da planilha atualizada {year}.
 				</p>
 				<p>
-					3. <strong>Garantia de 7 Dias:</strong> Em cumprimento ao Código
-					de Defesa do Consumidor, você dispõe de 7 dias a partir da aprovação
-					da compra para solicitar o cancelamento e reembolso integral caso
-					não fique satisfeito.
+					3. <strong>Garantia de 7 Dias:</strong> Em cumprimento ao
+					Código de Defesa do Consumidor, você dispõe de 7 dias a
+					partir da aprovação da compra para solicitar o cancelamento
+					e reembolso integral caso não fique satisfeito.
 				</p>
 				<p>
-					4. <strong>Resultados:</strong> Os métodos e ferramentas são fornecidos
-					como suporte de organização. Os resultados práticos dependem do
-					engajamento e execução consistente por parte do usuário.
+					4. <strong>Resultados:</strong> Os métodos e ferramentas são
+					fornecidos como suporte de organização. Os resultados
+					práticos dependem do engajamento e execução consistente por
+					parte do usuário.
 				</p>
 			</div>
 		</div>
@@ -1029,33 +1041,37 @@ const year = 2027;
 					type="button"
 					class="ds-modal-close"
 					data-close-modal="modal-privacidade"
-					aria-label="Fechar">✕</button
+					aria-label="Fechar"
 				>
+					✕
+				</button>
 				<h3 id="modal-privacidade-title">Políticas de Privacidade</h3>
 				<p>
-					A sua privacidade é de suma importância para nós no <strong
-						>Tático School</strong
-					>.
+					A sua privacidade é de suma importância para nós no{" "}
+					<strong>Tático School</strong>.
 				</p>
 				<p>
-					1. <strong>Coleta de Dados:</strong> Coletamos apenas os dados
-					essenciais para o processamento do seu pedido e envio do acesso
-					ao produto (como nome e e-mail no ato do checkout).
+					1. <strong>Coleta de Dados:</strong> Coletamos apenas os
+					dados essenciais para o processamento do seu pedido e envio
+					do acesso ao produto (como nome e e-mail no ato do
+					checkout).
 				</p>
 				<p>
-					2. <strong>Uso dos Dados:</strong> Seus dados não serão vendidos,
-					alugados ou compartilhados com terceiros, exceto com as plataformas
-					de pagamento seguras e processamento necessárias para liberação
-					da compra.
+					2. <strong>Uso dos Dados:</strong> Seus dados não serão
+					vendidos, alugados ou compartilhados com terceiros, exceto
+					com as plataformas de pagamento seguras e processamento
+					necessárias para liberação da compra.
 				</p>
 				<p>
-					3. <strong>Segurança:</strong> Todas as transações financeiras
-					são criptografadas com certificado SSL padrão bancário.
+					3. <strong>Segurança:</strong> Todas as transações
+					financeiras são criptografadas com certificado SSL padrão
+					bancário.
 				</p>
 				<p>
-					4. <strong>Cookies e Rastreamento:</strong> Utilizamos pixels
-					de conversão anônimos (Google Analytics, Meta Pixel) estritamente
-					para medição de tráfego e melhoria da experiência de navegação.
+					4. <strong>Cookies e Rastreamento:</strong> Utilizamos
+					pixels de conversão anônimos (Google Analytics, Meta Pixel)
+					estritamente para medição de tráfego e melhoria da
+					experiência de navegação.
 				</p>
 			</div>
 		</div>
